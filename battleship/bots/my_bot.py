@@ -294,4 +294,3 @@ class MyBot(Bot):
             if ok:
                 return cells
         return None
-```
